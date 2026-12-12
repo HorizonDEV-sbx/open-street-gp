@@ -20,7 +20,7 @@ Questa repo contiene solo le versioni pronte da installare: il pulsante **Impost
 | Forziere aperto |
 
 ## Non ufficiale
-Progetto di un appassionato, gratuito e senza pubblicità. Non è associato a Formula 1, FIA, team o piloti, né approvato da loro. Nomi e numeri dei piloti servono solo a identificarli; gli avatar sono figure 3D generiche, senza loghi né foto. Chi ha diritti su un contenuto può chiederne la rimozione aprendo una issue.
+Progetto di un appassionato, gratuito e senza pubblicità. Non è associato a Formula 1, FIA, team o piloti, né approvato da loro. Nomi e numeri dei piloti servono solo a identificarli; gli avatar sono figure 3D stilizzate che riprendono solo i tratti generali (capelli, colore della pelle, barba), fatte senza foto e senza loghi: non sono ritratti. Chi ha diritti su un contenuto può chiederne la rimozione aprendo una issue.
 
 ## Crediti
 - Mappe: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) e [Overture Maps Foundation](https://overturemaps.org), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Cartina del menu: Natural Earth (pubblico dominio). I dati delle piste ricavati dalle mappe sono disponibili sotto ODbL.
