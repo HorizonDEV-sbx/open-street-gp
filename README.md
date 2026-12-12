@@ -5,7 +5,19 @@ Questa repo contiene solo le versioni pronte da installare: il pulsante **Impost
 **[Scarica l'ultima versione](../../releases/latest)**
 
 - **Android**: apri il file `.apk`. Per aggiornare, installalo sopra la versione che hai già: i progressi restano. Non disinstallare prima, altrimenti si cancellano.
+- **PC e Mac**: scarica lo `.zip` per Windows o per Mac. Su Mac la prima volta: clic destro sull'app > Apri. Su Windows: "Ulteriori informazioni" > "Esegui comunque". I progressi si spostano da un dispositivo all'altro con **Impostazioni → Trasferimento dati**.
 - **iPhone**: il file `.ipa` non è firmato. Va firmato con uno strumento come Sideloadly o AltStore. Per conservare i progressi usa sempre lo stesso Apple ID e lo stesso identificativo dell'app.
+
+## Schermate
+| <img src="screenshots/01-titolo.jpg" width="240" alt="Schermata del titolo"> | <img src="screenshots/02-menu.jpg" width="240" alt="Menu principale"> | <img src="screenshots/03-gara-roma.jpg" width="240" alt="Gara a Roma"> |
+|---|---|---|
+| Schermata del titolo | Menu principale | Gara a Roma |
+| <img src="screenshots/04-gara-kyoto.jpg" width="240" alt="Gara a Kyoto"> | <img src="screenshots/05-gara-parigi.jpg" width="240" alt="Partenza a Parigi"> | <img src="screenshots/06-scegli-pista.jpg" width="240" alt="Scelta della pista sulla mappa"> |
+| Gara a Kyoto | Partenza a Parigi | Scelta della pista sulla mappa |
+| <img src="screenshots/07-garage-aziende.jpg" width="240" alt="Garage: ricerca per azienda e contratti"> | <img src="screenshots/08-garage-auto.jpg" width="240" alt="Garage: edizioni e rarità"> | <img src="screenshots/09-gomme.jpg" width="240" alt="Gomme e scie"> |
+| Garage: ricerca per azienda e contratti | Garage: edizioni e rarità | Gomme e scie |
+| <img src="screenshots/10-forziere.jpg" width="240" alt="Forziere aperto"> |
+| Forziere aperto |
 
 ## Non ufficiale
 Progetto di un appassionato, gratuito e senza pubblicità. Non è associato a Formula 1, FIA, team o piloti, né approvato da loro. Nomi e numeri dei piloti servono solo a identificarli; gli avatar sono figure 3D generiche, senza loghi né foto. Chi ha diritti su un contenuto può chiederne la rimozione aprendo una issue.
